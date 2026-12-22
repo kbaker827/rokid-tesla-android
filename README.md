@@ -1,5 +1,7 @@
 # Rokid Tesla HUD (Android)
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Android app that connects to the **Tesla Fleet API** and streams live vehicle data to **Rokid AR glasses** (TCP :8092).
 
 ```
